@@ -1,6 +1,6 @@
 ---
 title: "Markdownの先頭YAMLヘッダを1行に畳むEmacsマイナーモードを作る"
-date: 2026-12-07T21:00:00+09:00
+date: 2026-12-07T18:00:00+09:00
 draft: true
 ai_assisted: true
 tags: ["Emacs", "Markdown"]
